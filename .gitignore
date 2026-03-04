@@ -1,0 +1,50 @@
+# Large data files (exceed GitHub's 100MB limit)
+X.txt
+y.txt
+
+# Food image dataset
+food/
+
+# Transgender health datasets (large CSVs)
+trans/*.csv
+trans/*.docx
+
+# Saved model files (large binaries)
+nutrigenome_equity_prototype/models_saved/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+.eggs/
+*.whl
+
+# Virtual environments
+venv/
+env/
+.env/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment variables
+.env
+.env.local
